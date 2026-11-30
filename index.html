@@ -1,13 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='fr'>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon premier site</title>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Djimasngar Djerane | Développeur Web et Mobile</title>
+  <meta name='description' content='Portfolio de Djimasngar Djerane, étudiant en 3e année de Développement d&#39;Applications Web et Mobiles à N&#39;Djamena (Tchad). Projets React, Node.js et TypeScript.'>
+  <meta property='og:title' content='Djimasngar Djerane | Développeur Web et Mobile'>
+  <meta property='og:description' content='Étudiant en développement web et mobile à N&#39;Djamena. Découvrez mes projets full-stack.'>
+  <meta property='og:type' content='website'>
+  <link rel='stylesheet' href='style.css'>
 </head>
 <body>
-    <h1>Bonjour, je suis un developpeur</h1>
+  <header class='navbar'>
+    <a class='logo' href='#accueil'>DJ<span>.</span></a>
+    <button class='menu-btn' id='menu-btn' aria-label='Ouvrir le menu'>☰</button>
+    <nav id='menu'>
+      <a href='#apropos'>À propos</a>
+      <a href='#competences'>Compétences</a>
+      <a href='#projets'>Projets</a>
+      <a href='#parcours'>Parcours</a>
+      <a href='#contact'>Contact</a>
+      <button class='theme-btn' id='theme-btn' aria-label='Changer de thème'>🌓</button>
+    </nav>
+  </header>
 
-    <p>je suis passionné par le developpement web</p>
+  <main>
+    <section id='accueil' class='hero'>
+      <div class='hero-inner'>
+        <p class='eyebrow'>Bonjour, je suis</p>
+        <h1>Djimasngar <span class='accent'>Djerane</span></h1>
+        <h2>Développeur web et mobile en formation</h2>
+        <p class='lead'>Étudiant en 3e année de Développement d'Applications Web et Mobiles à N'Djamena (Tchad). Je conçois des applications full-stack avec React, Node.js et TypeScript, et je recherche un stage ou une première expérience professionnelle.</p>
+        <div class='cta'>
+          <a class='btn primary' href='#projets'>Voir mes projets</a>
+          <a class='btn' href='#contact'>Me contacter</a>
+          <a class='btn' href='https://github.com/DJERANEDJIMASNGAR' target='_blank' rel='noopener'>GitHub</a>
+        </div>
+        <ul class='facts'>
+          <li>📍 N'Djamena, Tchad</li>
+          <li>🎓 3e année en développement web et mobile</li>
+          <li>🟢 Disponible pour un stage</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id='apropos' class='section reveal'>
+      <h2 class='title'>À propos</h2>
+      <div class='grid two'>
+        <p>Je suis passionné par la création d'applications utiles et bien structurées. Mes projets couvrent le front-end avec React, le back-end avec des API REST sécurisées, et la gestion de données avec des bases relationnelles.</p>
+        <p>J'aime documenter mon travail, organiser mon code proprement et collaborer avec Git et GitHub. Je cherche un environnement où progresser auprès de développeurs expérimentés tout en apportant des résultats concrets.</p>
+      </div>
+    </section>
+
+    <section id='competences' class='section reveal'>
+      <h2 class='title'>Compétences</h2>
+      <div class='grid three'>
+        <article class='card'>
+          <h3>Front-end</h3>
+          <ul class='tags'><li>React</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li></ul>
+        </article>
+        <article class='card'>
+          <h3>Back-end</h3>
+          <ul class='tags'><li>Node.js</li><li>Express</li><li>API REST</li><li>JWT</li><li>bcrypt</li><li>express-validator</li></ul>
+        </article>
+        <article class='card'>
+          <h3>Données et outils</h3>
+          <ul class='tags'><li>Prisma</li><li>PostgreSQL</li><li>Drizzle ORM</li><li>Git</li><li>GitHub</li><li>pnpm</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id='projets' class='section reveal'>
+      <h2 class='title'>Projets</h2>
+      <div class='grid three'>
+        <article class='card project'>
+          <h3>PharmaCare</h3>
+          <p>Système de gestion de pharmacie full-stack : médicaments, stocks, ventes, clients, fournisseurs et utilisateurs, avec tableau de bord.</p>
+          <ul class='tags'><li>React</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li></ul>
+          <a href='https://github.com/DJERANEDJIMASNGAR/pharmacare' target='_blank' rel='noopener'>Voir le code →</a>
+        </article>
+        <article class='card project'>
+          <h3>API REST sécurisée</h3>
+          <p>API Node.js avec inscription, connexion JWT, routes protégées, validation des données, limitation de requêtes et gestion des erreurs.</p>
+          <ul class='tags'><li>Node.js</li><li>Express</li><li>Prisma</li><li>JWT</li></ul>
+          <a href='https://github.com/DJERANEDJIMASNGAR/tp2-backend' target='_blank' rel='noopener'>Voir le code →</a>
+        </article>
+        <article class='card project'>
+          <h3>Gestion de personnel</h3>
+          <p>Application React qui charge des utilisateurs depuis une API, avec recherche en direct, ajout, suppression et compteur.</p>
+          <ul class='tags'><li>React</li><li>Vite</li><li>API</li></ul>
+          <a href='https://github.com/DJERANEDJIMASNGAR/ReactProjet-Gestions-de-personnels' target='_blank' rel='noopener'>Voir le code →</a>
+        </article>
+        <article class='card project'>
+          <h3>Gestionnaire de tâches</h3>
+          <p>To-do list en JavaScript natif avec filtre par statut, recherche et validation de saisie.</p>
+          <ul class='tags'><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a href='https://github.com/DJERANEDJIMASNGAR/Projetgithub' target='_blank' rel='noopener'>Voir le code →</a>
+        </article>
+        <article class='card project'>
+          <h3>Portfolio React</h3>
+          <p>Site portfolio en React et TypeScript avec sections Accueil, À propos, Compétences, Projets, Parcours et Contact.</p>
+          <ul class='tags'><li>React</li><li>TypeScript</li><li>Tailwind</li></ul>
+          <a href='https://github.com/DJERANEDJIMASNGAR/djerane-portfolio' target='_blank' rel='noopener'>Voir le code →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id='parcours' class='section reveal'>
+      <h2 class='title'>Parcours</h2>
+      <ol class='timeline'>
+        <li><span class='date'>Aujourd'hui</span><h3>3e année, Développement d'Applications Web et Mobiles</h3><p>Projets full-stack, API REST, React et bases de données.</p></li>
+        <li><span class='date'>2026</span><h3>Premiers projets sur GitHub</h3><p>Création de mon compte et publication de projets de formation et de projets intégratifs.</p></li>
+      </ol>
+    </section>
+
+    <section id='contact' class='section reveal'>
+      <h2 class='title'>Contact</h2>
+      <p class='lead'>Une opportunité de stage, un projet ou une question ? Écrivez-moi.</p>
+      <div class='cta'>
+        <a class='btn primary' href='mailto:djeranedjimasngar188@gmail.com'>djeranedjimasngar188@gmail.com</a>
+        <a class='btn' href='https://github.com/DJERANEDJIMASNGAR' target='_blank' rel='noopener'>github.com/DJERANEDJIMASNGAR</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class='footer'>
+    <p>© <span id='year'></span> Djimasngar Djerane · N'Djamena, Tchad</p>
+  </footer>
+
+  <script src='script.js'></script>
 </body>
 </html>
