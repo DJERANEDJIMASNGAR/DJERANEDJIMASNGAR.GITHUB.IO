@@ -1,175 +1,288 @@
 <!DOCTYPE html>
-<html lang='fr'>
+<html lang="fr">
 <head>
-  <meta charset='UTF-8'>
-  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
-  <title>Djimasngar Djerane | Développeur Web et Mobile</title>
-  <meta name='description' content='Portfolio de Djimasngar Djerane, développeur d&#39;applications web et mobile, étudiant en 3e année à N&#39;Djamena, Tchad. Android (Kotlin, Firebase), React, Node.js, TypeScript.'>
-  <meta property='og:title' content='Djimasngar Djerane | Développeur Web et Mobile'>
-  <meta property='og:description' content='Développeur d&#39;applications web et mobile à N&#39;Djamena. Découvrez mes projets et téléchargez mon CV.'>
-  <meta property='og:type' content='website'>
-  <link rel='stylesheet' href='style.css'>
-  <style>
-    .hero-wrap{display:flex;align-items:center;gap:48px;flex-wrap:wrap-reverse;max-width:1100px}
-    .avatar{width:220px;height:220px;border-radius:50%;object-fit:cover;border:4px solid var(--accent2);box-shadow:0 10px 40px color-mix(in srgb,var(--accent) 30%,transparent);flex-shrink:0}
-    .shot{width:100%;height:auto;border-radius:10px;border:1px solid var(--border);margin-bottom:14px;display:block}
-    .meta{color:var(--muted);font-size:.9rem;margin-bottom:10px}
-    .certs{display:grid;gap:12px}
-    .certs li{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 16px}
-    .certs span{display:block;color:var(--muted);font-size:.9rem}
-    @media (max-width:760px){.avatar{width:160px;height:160px}.hero-wrap{gap:24px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Djimasngar Djerane, développeur d'applications web et mobile</title>
+<meta name="description" content="Portfolio de Djimasngar Djerane, étudiant en 3e année à N'Djamena (Tchad). Applications Android avec Kotlin et Firebase, applications web avec React et Node.js. Disponible pour un stage.">
+<meta property="og:title" content="Djimasngar Djerane, développeur d'applications web et mobile">
+<meta property="og:description" content="Applications Android (Kotlin, Firebase) et web (React, Node.js). Disponible pour un stage à N'Djamena.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3Crect width='1' height='2' fill='%23002664'/%3E%3Crect x='1' width='1' height='2' fill='%23FECB00'/%3E%3Crect x='2' width='1' height='2' fill='%23C60C30'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papier:#F3F5F7;
+  --encre:#0E1B2C;
+  --discret:#46546A;
+  --trait:#CBD3DC;
+  --bleu:#0F3FA3;
+  --sur-bleu:#FFFFFF;
+  --jaune:#FECB00;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --papier:#0C1626;
+    --encre:#E8EDF5;
+    --discret:#A3B1C6;
+    --trait:#26364D;
+    --bleu:#8FB2FF;
+    --sur-bleu:#0C1626;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:18px;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  background:var(--papier);color:var(--encre);line-height:1.6;
+}
+/* Bande aux couleurs du drapeau du Tchad : bleu, jaune, rouge */
+body::before{
+  content:"";display:block;height:8px;
+  background:linear-gradient(90deg,#002664 0 33.34%,#FECB00 0 66.67%,#C60C30 0);
+}
+a{color:var(--bleu);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid var(--bleu);outline-offset:3px}
+.lien-evitement{position:absolute;left:-9999px;top:12px;background:var(--encre);color:var(--papier);padding:8px 14px;z-index:5}
+.lien-evitement:focus{left:12px}
+.page{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* En-tête */
+.haut{display:flex;justify-content:flex-end;gap:28px;flex-wrap:wrap;padding:22px 0 0}
+.haut a{color:var(--discret);text-decoration:none;font-weight:500}
+.haut a:hover{color:var(--encre);text-decoration:underline;text-decoration-thickness:2px}
+
+/* Accueil */
+.accueil{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:56px;align-items:start;padding:48px 0 24px}
+h1{
+  font-size:clamp(2.8rem,8.2vw,5.6rem);line-height:.98;font-weight:800;
+  letter-spacing:-.035em;margin-bottom:22px;
+}
+.role{font-size:clamp(1.25rem,2.6vw,1.65rem);line-height:1.3;font-weight:500;max-width:30ch;margin-bottom:18px}
+.intro{color:var(--discret);max-width:56ch;margin-bottom:22px}
+.dispo{display:flex;align-items:center;gap:12px;font-weight:700;margin-bottom:28px}
+.pastille{width:14px;height:14px;background:var(--jaune);flex:none}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.bouton{
+  display:inline-block;background:var(--bleu);color:var(--sur-bleu);font-weight:700;
+  padding:.8em 1.3em;border-radius:2px;text-decoration:none;
+}
+.bouton:hover{background:var(--encre);color:var(--papier);text-decoration:none}
+.portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;display:block;background:var(--trait)}
+
+/* Sections */
+.bloc{padding-top:96px}
+h2{font-size:2rem;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin-bottom:28px}
+.ligne{
+  display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 40px;
+  padding:26px 0;border-top:1px solid var(--trait);
+}
+.ligne:last-child{border-bottom:1px solid var(--trait)}
+.ligne h3{font-size:1.3rem;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.ligne .etiquette{color:var(--discret);font-size:.9rem;margin-top:2px}
+.corps p{max-width:62ch}
+.corps p + p{margin-top:10px}
+.pile{color:var(--discret);font-size:.95rem}
+.capture{display:block;width:100%;height:auto;margin-top:18px;border:1px solid var(--trait)}
+.sans-code{color:var(--discret);font-size:.95rem}
+.ligne dt{font-weight:700}
+.ligne dd{max-width:62ch}
+.ligne ul{list-style:none}
+.ligne ul li + li{margin-top:2px}
+
+/* Contact */
+.courriel{
+  display:inline-block;font-size:clamp(1.35rem,4.4vw,2.4rem);font-weight:800;letter-spacing:-.02em;
+  line-height:1.2;overflow-wrap:anywhere;margin:6px 0 20px;
+}
+.autres{display:flex;flex-wrap:wrap;gap:10px 28px}
+.pied{margin-top:96px;padding:24px 0 40px;border-top:1px solid var(--trait);color:var(--discret);font-size:.9rem}
+
+@media (max-width:760px){
+  html{font-size:17px}
+  .haut{justify-content:flex-start;gap:8px 22px}
+  .accueil{grid-template-columns:1fr;gap:28px;padding-top:32px}
+  .portrait{width:132px;aspect-ratio:1;order:-1}
+  .bloc{padding-top:72px}
+  .ligne{grid-template-columns:1fr;gap:6px}
+}
+</style>
 </head>
 <body>
-  <header class='navbar'>
-    <a class='logo' href='#accueil'>DJ<span>.</span></a>
-    <button class='menu-btn' id='menu-btn' aria-label='Ouvrir le menu'>☰</button>
-    <nav id='menu'>
-      <a href='#apropos'>À propos</a>
-      <a href='#competences'>Compétences</a>
-      <a href='#projets'>Projets</a>
-      <a href='#parcours'>Parcours</a>
-      <a href='#contact'>Contact</a>
-      <button class='theme-btn' id='theme-btn' aria-label='Changer de thème'>🌓</button>
-    </nav>
+<a class="lien-evitement" href="#projets">Aller aux projets</a>
+<div class="page">
+
+  <nav class="haut" aria-label="Navigation principale">
+    <a href="#projets">Projets</a>
+    <a href="#competences">Compétences</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="accueil">
+    <div>
+      <h1>Djimasngar Djerane</h1>
+      <p class="role">Développeur d'applications web et mobile à N'Djamena.</p>
+      <p class="intro">Étudiant en 3e année à l'ENASTIC. Je construis des applications Android avec Kotlin et Firebase, et des applications web avec React et Node.js.</p>
+      <p class="dispo"><span class="pastille" aria-hidden="true"></span>Disponible pour un stage</p>
+      <div class="actions">
+        <a class="bouton" href="CV-Djerane-Djimasngar.pdf" download>Télécharger mon CV</a>
+        <a href="mailto:djeranedjimasngar188@gmail.com">Envoyer un e-mail</a>
+        <a href="https://www.linkedin.com/in/djimasngar-djerane" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/DJERANEDJIMASNGAR" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <img class="portrait" src="photo-djerane.jpeg" alt="Portrait de Djimasngar Djerane" width="480" height="480">
   </header>
 
   <main>
-    <section id='accueil' class='hero'>
-      <div class='hero-wrap'>
-        <div class='hero-inner'>
-          <p class='eyebrow'>Bonjour, je suis</p>
-          <h1>Djimasngar <span class='accent'>Djerane</span></h1>
-          <h2>Développeur d'applications web et mobile</h2>
-          <p class='lead'>Étudiant en 3e année de développement d'applications web et mobile à l'ENASTIC et formateur en bureautique. Je conçois des applications Android (Kotlin, Firebase, Google Maps SDK) et des applications web full-stack avec React, Node.js et TypeScript. Je recherche un stage ou une première expérience professionnelle.</p>
-          <div class='cta'>
-            <a class='btn primary' href='#projets'>Voir mes projets</a>
-            <a class='btn' href='CV-Djerane-Djimasngar.pdf' download>Télécharger mon CV</a>
-            <a class='btn' href='#contact'>Me contacter</a>
-            <a class='btn' href='https://github.com/DJERANEDJIMASNGAR' target='_blank' rel='noopener'>GitHub</a>
-          </div>
-          <ul class='facts'>
-            <li>📍 N'Djamena, Tchad</li>
-            <li>🎓 3e année en développement web et mobile</li>
-            <li>🟢 Disponible pour un stage</li>
+
+    <section class="bloc" id="projets" aria-labelledby="t-projets">
+      <h2 id="t-projets">Projets</h2>
+
+      <article class="ligne">
+        <div>
+          <h3>PharmaCare</h3>
+          <p class="etiquette">Application full-stack</p>
+        </div>
+        <div class="corps">
+          <p>Gestion de pharmacie. L'interface propose la connexion, un tableau de bord et le catalogue des médicaments. L'API gère aussi les stocks, les ventes, les clients, les fournisseurs et les utilisateurs ; leurs pages sont en cours de réalisation.</p>
+          <p class="pile">React, TypeScript, Express, PostgreSQL</p>
+          <p><a href="https://github.com/DJERANEDJIMASNGAR/pharmacare" target="_blank" rel="noopener">Voir le code sur GitHub</a></p>
+          <img class="capture" src="https://raw.githubusercontent.com/DJERANEDJIMASNGAR/pharmacare/main/docs/captures/pharmacare-tableau-de-bord.png" alt="Tableau de bord de PharmaCare : chiffre d'affaires, ventes et alertes de stock" loading="lazy">
+        </div>
+      </article>
+
+      <article class="ligne">
+        <div>
+          <h3>Géolocalisation de restaurants</h3>
+          <p class="etiquette">Application Android, projet académique ENASTIC, 2024-2025</p>
+        </div>
+        <div class="corps">
+          <p>Application qui place des restaurants sur une carte. Architecture MVVM, cartographie avec Google Maps SDK, authentification et base de données avec Firebase Authentication et Firestore.</p>
+          <p class="pile">Kotlin, MVVM, Firebase, Google Maps SDK</p>
+          <p class="sans-code">Code non publié.</p>
+        </div>
+      </article>
+
+      <article class="ligne">
+        <div>
+          <h3>API REST sécurisée</h3>
+          <p class="etiquette">Serveur Node.js</p>
+        </div>
+        <div class="corps">
+          <p>Inscription, connexion par jeton JWT, routes protégées, validation des données et limitation du nombre de requêtes.</p>
+          <p class="pile">Node.js, Express, Prisma, JWT</p>
+          <p><a href="https://github.com/DJERANEDJIMASNGAR/tp2-backend" target="_blank" rel="noopener">Voir le code sur GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="ligne">
+        <div>
+          <h3>Gestion de personnel</h3>
+          <p class="etiquette">Application React</p>
+        </div>
+        <div class="corps">
+          <p>Liste d'utilisateurs chargée depuis une API publique, avec recherche en direct, ajout et suppression.</p>
+          <p class="pile">React, Vite</p>
+          <p><a href="https://github.com/DJERANEDJIMASNGAR/ReactProjet-Gestions-de-personnels" target="_blank" rel="noopener">Voir le code sur GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="ligne">
+        <div>
+          <h3>Gestionnaire de tâches</h3>
+          <p class="etiquette">JavaScript natif</p>
+        </div>
+        <div class="corps">
+          <p>Ajout, modification et suppression de tâches, filtre par statut et recherche. Les tâches restent enregistrées dans le navigateur.</p>
+          <p class="pile">HTML, CSS, JavaScript</p>
+          <p><a href="https://github.com/DJERANEDJIMASNGAR/Projetgithub" target="_blank" rel="noopener">Voir le code sur GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="ligne">
+        <div>
+          <h3>Portfolio React</h3>
+          <p class="etiquette">Site web</p>
+        </div>
+        <div class="corps">
+          <p>Un second portfolio, écrit en React avec TypeScript et Tailwind CSS.</p>
+          <p class="pile">React, TypeScript, Tailwind CSS</p>
+          <p><a href="https://github.com/DJERANEDJIMASNGAR/djerane-portfolio" target="_blank" rel="noopener">Voir le code sur GitHub</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="bloc" id="competences" aria-labelledby="t-competences">
+      <h2 id="t-competences">Compétences</h2>
+      <dl>
+        <div class="ligne"><dt>Mobile</dt><dd>Android (Kotlin), Firebase (Authentication, Firestore), Google Maps SDK, architecture MVVM</dd></div>
+        <div class="ligne"><dt>Web, interface</dt><dd>React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite</dd></div>
+        <div class="ligne"><dt>Web, serveur</dt><dd>Node.js, Express, API REST, JWT</dd></div>
+        <div class="ligne"><dt>Données</dt><dd>PostgreSQL, Prisma, Drizzle ORM</dd></div>
+        <div class="ligne"><dt>Outils</dt><dd>Git, GitHub, gestion de projet Agile</dd></div>
+        <div class="ligne"><dt>Bureautique</dt><dd>Word, Excel, PowerPoint</dd></div>
+        <div class="ligne"><dt>Langues</dt><dd>Français courant, anglais de niveau international</dd></div>
+      </dl>
+    </section>
+
+    <section class="bloc" id="parcours" aria-labelledby="t-parcours">
+      <h2 id="t-parcours">Parcours</h2>
+      <div class="ligne">
+        <div><h3>Aujourd'hui</h3></div>
+        <div class="corps">
+          <p><strong>3e année, développement d'applications web et mobile, ENASTIC.</strong></p>
+          <p>Android avec Kotlin, Firebase et Google Maps SDK, architecture MVVM, Java avancé (programmation concurrente), notions de Swift, React, API REST et bases de données.</p>
+        </div>
+      </div>
+      <div class="ligne">
+        <div><h3>2025 - 2026</h3></div>
+        <div class="corps">
+          <p><strong>Agent recenseur, recensement général de la population.</strong></p>
+          <p>Mission de 2 mois à Amdjarass, dans la province de l'Ennedi-Est. Collecte de données sur le terrain avec des outils numériques de type KoboCollect.</p>
+        </div>
+      </div>
+      <div class="ligne">
+        <div><h3>3 ans</h3></div>
+        <div class="corps">
+          <p><strong>Formateur en bureautique.</strong></p>
+          <p>Cours de soutien en Word, Excel et PowerPoint pour des élèves, des étudiants et des adultes, en sessions de 1 à 3 mois pendant les vacances, avec un accompagnement individuel.</p>
+        </div>
+      </div>
+      <div class="ligne">
+        <div><h3>Certifications</h3></div>
+        <div class="corps">
+          <ul>
+            <li>Apprendre Word 2019, Cursa, septembre 2026</li>
+            <li>Apprendre Excel 2019, Cursa, septembre 2026</li>
+            <li>Microsoft PowerPoint complète, Cursa, septembre 2026</li>
+            <li>Gestion de projet Agile, HP LIFE, septembre 2026</li>
           </ul>
         </div>
-        <img class='avatar' src='photo-djerane.jpeg' alt='Portrait de Djimasngar Djerane' width='220' height='220'>
       </div>
     </section>
 
-    <section id='apropos' class='section reveal'>
-      <h2 class='title'>À propos</h2>
-      <div class='grid two'>
-        <p>Je suis passionné par la création d'applications utiles et bien structurées. Mes projets couvrent les applications Android avec l'architecture MVVM, le front-end avec React, les API REST sécurisées et la gestion de données avec des bases relationnelles et Firebase.</p>
-        <p>J'enseigne aussi Word, Excel et PowerPoint à des élèves, des étudiants et des adultes, ce qui m'a appris à expliquer clairement. J'ai également participé à des opérations de collecte de données sur le terrain. Je cherche un environnement où progresser auprès de développeurs expérimentés tout en apportant des résultats concrets.</p>
+    <section class="bloc" id="contact" aria-labelledby="t-contact">
+      <h2 id="t-contact">Contact</h2>
+      <p>Pour un stage, un projet ou une question, écrivez-moi.</p>
+      <a class="courriel" href="mailto:djeranedjimasngar188@gmail.com">djeranedjimasngar188@gmail.com</a>
+      <div class="autres">
+        <a href="https://www.linkedin.com/in/djimasngar-djerane" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/DJERANEDJIMASNGAR" target="_blank" rel="noopener">GitHub</a>
+        <a href="CV-Djerane-Djimasngar.pdf" download>Télécharger mon CV</a>
       </div>
     </section>
 
-    <section id='competences' class='section reveal'>
-      <h2 class='title'>Compétences</h2>
-      <div class='grid three'>
-        <article class='card'>
-          <h3>Développement mobile</h3>
-          <ul class='tags'><li>Android</li><li>Kotlin</li><li>Firebase</li><li>Firestore</li><li>Google Maps SDK</li><li>MVVM</li></ul>
-        </article>
-        <article class='card'>
-          <h3>Front-end</h3>
-          <ul class='tags'><li>React</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li></ul>
-        </article>
-        <article class='card'>
-          <h3>Back-end</h3>
-          <ul class='tags'><li>Node.js</li><li>Express</li><li>API REST</li><li>JWT</li><li>bcrypt</li><li>express-validator</li></ul>
-        </article>
-        <article class='card'>
-          <h3>Données et outils</h3>
-          <ul class='tags'><li>Prisma</li><li>PostgreSQL</li><li>Drizzle ORM</li><li>Git</li><li>GitHub</li><li>pnpm</li></ul>
-        </article>
-        <article class='card'>
-          <h3>Bureautique et gestion</h3>
-          <ul class='tags'><li>Word</li><li>Excel</li><li>PowerPoint</li><li>Gestion de projet Agile</li><li>Collecte de données</li></ul>
-        </article>
-        <article class='card'>
-          <h3>Langues</h3>
-          <ul class='tags'><li>Français : courant</li><li>Anglais : niveau international</li></ul>
-        </article>
-      </div>
-    </section>
-
-    <section id='projets' class='section reveal'>
-      <h2 class='title'>Projets</h2>
-      <div class='grid three'>
-        <article class='card project'>
-          <img class='shot' src='https://raw.githubusercontent.com/DJERANEDJIMASNGAR/pharmacare/main/docs/captures/pharmacare-tableau-de-bord.png' alt='Tableau de bord de PharmaCare' loading='lazy'>
-          <h3>PharmaCare</h3>
-          <p>Système de gestion de pharmacie full-stack : médicaments, stocks, ventes, clients, fournisseurs et utilisateurs, avec tableau de bord.</p>
-          <ul class='tags'><li>React</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li></ul>
-          <a href='https://github.com/DJERANEDJIMASNGAR/pharmacare' target='_blank' rel='noopener'>Voir le code →</a>
-        </article>
-        <article class='card project'>
-          <h3>Application Android de géolocalisation de restaurants</h3>
-          <p class='meta'>Projet académique, ENASTIC, 2024-2025</p>
-          <p>Application Android en Kotlin avec l'architecture MVVM : cartographie avec Google Maps SDK, authentification et base de données avec Firebase Authentication et Firestore, et rapport de projet.</p>
-          <ul class='tags'><li>Kotlin</li><li>MVVM</li><li>Firebase</li><li>Google Maps SDK</li></ul>
-        </article>
-        <article class='card project'>
-          <h3>API REST sécurisée</h3>
-          <p>API Node.js avec inscription, connexion JWT, routes protégées, validation des données, limitation de requêtes et gestion des erreurs.</p>
-          <ul class='tags'><li>Node.js</li><li>Express</li><li>Prisma</li><li>JWT</li></ul>
-          <a href='https://github.com/DJERANEDJIMASNGAR/tp2-backend' target='_blank' rel='noopener'>Voir le code →</a>
-        </article>
-        <article class='card project'>
-          <h3>Gestion de personnel</h3>
-          <p>Application React qui charge des utilisateurs depuis une API, avec recherche en direct, ajout, suppression et compteur.</p>
-          <ul class='tags'><li>React</li><li>Vite</li><li>API</li></ul>
-          <a href='https://github.com/DJERANEDJIMASNGAR/ReactProjet-Gestions-de-personnels' target='_blank' rel='noopener'>Voir le code →</a>
-        </article>
-        <article class='card project'>
-          <h3>Gestionnaire de tâches</h3>
-          <p>To-do list en JavaScript natif avec filtre par statut, recherche et validation de saisie.</p>
-          <ul class='tags'><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <a href='https://github.com/DJERANEDJIMASNGAR/Projetgithub' target='_blank' rel='noopener'>Voir le code →</a>
-        </article>
-        <article class='card project'>
-          <h3>Portfolio React</h3>
-          <p>Site portfolio en React et TypeScript avec sections Accueil, À propos, Compétences, Projets, Parcours et Contact.</p>
-          <ul class='tags'><li>React</li><li>TypeScript</li><li>Tailwind</li></ul>
-          <a href='https://github.com/DJERANEDJIMASNGAR/djerane-portfolio' target='_blank' rel='noopener'>Voir le code →</a>
-        </article>
-      </div>
-    </section>
-
-    <section id='parcours' class='section reveal'>
-      <h2 class='title'>Parcours</h2>
-      <ol class='timeline'>
-        <li><span class='date'>Aujourd'hui</span><h3>3e année, Développement d'Applications Web et Mobiles, ENASTIC</h3><p>Android (Kotlin), Firebase, Google Maps SDK, architecture MVVM, Java avancé (programmation concurrente), notions de Swift, projets full-stack, API REST, React et bases de données.</p></li>
-        <li><span class='date'>2025 - 2026</span><h3>Agent recenseur, Recensement général de la population</h3><p>Amdjarass (province de l'Ennedi-Est), mission de 2 mois. Collecte de données sur le terrain avec des outils numériques de type KoboCollect.</p></li>
-        <li><span class='date'>3 ans d'expérience</span><h3>Formateur en bureautique (Word, Excel, PowerPoint)</h3><p>Cours de soutien pour élèves, étudiants et adultes, en sessions de 1 à 3 mois pendant les vacances, avec accompagnement individuel.</p></li>      </ol>
-      <h3 style='margin:40px 0 16px'>Certifications</h3>
-      <ul class='certs'>
-        <li>Apprendre Word 2019<span>Cursa, septembre 2026</span></li>
-        <li>Apprendre Excel 2019<span>Cursa, septembre 2026</span></li>
-        <li>Microsoft PowerPoint complète<span>Cursa, septembre 2026</span></li>
-        <li>Gestion de projet Agile<span>HP LIFE, septembre 2026</span></li>
-      </ul>
-    </section>
-
-    <section id='contact' class='section reveal'>
-      <h2 class='title'>Contact</h2>
-      <p class='lead'>Une opportunité de stage, un projet ou une question ? Écrivez-moi.</p>
-      <div class='cta'>
-        <a class='btn primary' href='mailto:djeranedjimasngar188@gmail.com'>djeranedjimasngar188@gmail.com</a>
-        <a class='btn' href='https://www.linkedin.com/in/djimasngar-djerane' target='_blank' rel='noopener'>LinkedIn</a>
-        <a class='btn' href='https://github.com/DJERANEDJIMASNGAR' target='_blank' rel='noopener'>github.com/DJERANEDJIMASNGAR</a>
-        <a class='btn' href='CV-Djerane-Djimasngar.pdf' download>Télécharger mon CV</a>
-      </div>
-    </section>
   </main>
 
-  <footer class='footer'>
-    <p>© <span id='year'></span> Djimasngar Djerane · N'Djamena, Tchad</p>
+  <footer class="pied">
+    <p>Djimasngar Djerane, N'Djamena, Tchad. 2026.</p>
   </footer>
 
-  <script src='script.js'></script>
+</div>
 </body>
 </html>
